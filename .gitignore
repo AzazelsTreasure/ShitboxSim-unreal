@@ -1,0 +1,14 @@
+Binaries/
+Build/
+DerivedDataCache/
+Intermediate/
+Saved/
+.vs/
+*.VC.db
+*.sln
+*.suo
+*.uasset
+*.umap
+*.udk
+*.upk
+*.pak
